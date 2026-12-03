@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "jp-prefectures-47",
+      "title": "Japan (47 Prefectures)",
+      "category": "Asia",
+      "version": "1.1.0",
+      "url": "packs/jp-prefectures-47.json",
+      "sizeBytes": 77105,
+      "subdivisionCount": 47,
+      "sha256": "b58cf05aa556012090edbf344f43e6a456c3f24107caf9f3042080be41655c3c"
+    },
+    {
+      "id": "vn-provinces-34",
+      "title": "Vietnam (34 Provinces & Cities)",
+      "category": "Asia",
+      "version": "1.0.0",
+      "url": "packs/vn-provinces-34.json",
+      "sizeBytes": 49449,
+      "subdivisionCount": 34,
+      "sha256": "dd507c964465fd1548697e523f69fa63f5bdfb42a9647cb60eaba5e5aa306c36"
+    },
+    {
+      "id": "vn-provinces-63",
+      "title": "Vietnam (63 Historic Provinces)",
+      "category": "Asia",
+      "version": "1.0.0",
+      "url": "packs/vn-provinces-63.json",
+      "sizeBytes": 59795,
+      "subdivisionCount": 63,
+      "sha256": "d53cc84079f6a32ff139c68acb8126113be0343ccc8ecbc0e5557b5f63b6c804"
+    }
+  ]
+}
