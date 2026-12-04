@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "packs": [
     {
+      "id": "br-states-27",
+      "title": "Brazil (26 States + DF)",
+      "category": "South America",
+      "version": "1.0.0",
+      "url": "packs/br-states-27.json",
+      "sizeBytes": 17071,
+      "subdivisionCount": 27,
+      "sha256": "9b02a231b4706191ef9b804d4fad60db2c57f67bc8ae95311299ddb8f973b76f"
+    },
+    {
+      "id": "de-states-16",
+      "title": "Germany (16 States)",
+      "category": "Europe",
+      "version": "1.0.0",
+      "url": "packs/de-states-16.json",
+      "sizeBytes": 18397,
+      "subdivisionCount": 16,
+      "sha256": "492cbe320fdeb642c1dde186901b51dfb45e598666ed877cf30ff70ac2b71f7b"
+    },
+    {
       "id": "jp-prefectures-47",
       "title": "Japan (47 Prefectures)",
       "category": "Asia",
@@ -10,6 +30,16 @@
       "sizeBytes": 77105,
       "subdivisionCount": 47,
       "sha256": "b58cf05aa556012090edbf344f43e6a456c3f24107caf9f3042080be41655c3c"
+    },
+    {
+      "id": "us-states-51",
+      "title": "United States (50 States + DC)",
+      "category": "North America",
+      "version": "1.0.0",
+      "url": "packs/us-states-51.json",
+      "sizeBytes": 51713,
+      "subdivisionCount": 51,
+      "sha256": "aec50154812df1c144b089cb85242c3cf3cac9636873e6dc892ef02c4e81da40"
     },
     {
       "id": "vn-provinces-34",
