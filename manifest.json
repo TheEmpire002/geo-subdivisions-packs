@@ -7,9 +7,9 @@
       "category": "South America",
       "version": "1.1.0",
       "url": "packs/br-states-27.json",
-      "sizeBytes": 43185,
+      "sizeBytes": 44112,
       "subdivisionCount": 27,
-      "sha256": "514ca2de8741617261da6ce8bf7017d0b32d3ab4da9ebb78eb12b535938a51eb"
+      "sha256": "2b8c895d84269c0708263bc3c276164cfc0a0058feb78fdfc565390999d33cd6"
     },
     {
       "id": "de-states-16",
@@ -17,9 +17,9 @@
       "category": "Europe",
       "version": "1.1.0",
       "url": "packs/de-states-16.json",
-      "sizeBytes": 58179,
+      "sizeBytes": 58694,
       "subdivisionCount": 16,
-      "sha256": "931e037f9e5a288f19c181bcfd2ad670aa44072affc62fbda970127dca0fd3c2"
+      "sha256": "ef6fd8db3abf194556e44e371179986b707e3202800984e78bcdd507c1437e73"
     },
     {
       "id": "jp-prefectures-47",
@@ -27,9 +27,9 @@
       "category": "Asia",
       "version": "1.2.0",
       "url": "packs/jp-prefectures-47.json",
-      "sizeBytes": 96623,
+      "sizeBytes": 98211,
       "subdivisionCount": 47,
-      "sha256": "87db2dd09ce155d970f4621f433ec407b93dc008080d316293622e5145383153"
+      "sha256": "c05584768d6fb257f8524cb915e1a9d9cbd155799ac532aee27fe10d92c11d88"
     },
     {
       "id": "us-states-51",
@@ -37,9 +37,9 @@
       "category": "North America",
       "version": "1.1.0",
       "url": "packs/us-states-51.json",
-      "sizeBytes": 84419,
+      "sizeBytes": 86159,
       "subdivisionCount": 51,
-      "sha256": "f5609d8e5d68a4859598e045ce1304b0162863f7c21b92dd361521dd139b021e"
+      "sha256": "f12122a1de7a0cfa84bb8b676a6320f1379c1d6cfc6aa2b94af584cb412b6b3b"
     },
     {
       "id": "vn-provinces-34",
@@ -47,9 +47,9 @@
       "category": "Asia",
       "version": "1.1.0",
       "url": "packs/vn-provinces-34.json",
-      "sizeBytes": 77297,
+      "sizeBytes": 78443,
       "subdivisionCount": 34,
-      "sha256": "66ab0f608f1316381e40abfe044fdcc053f3f1053400be17dc598c35538a1d3d"
+      "sha256": "dc8db68ddd19cae26a109ebf683d9db5747c98bbc69eb9bfdc5635d69fbf4607"
     },
     {
       "id": "vn-provinces-63",
@@ -57,9 +57,9 @@
       "category": "Asia",
       "version": "1.1.0",
       "url": "packs/vn-provinces-63.json",
-      "sizeBytes": 87643,
+      "sizeBytes": 89769,
       "subdivisionCount": 63,
-      "sha256": "dfb25e129a32fc4bc6a274cda2eb4258b5a914c54f90c685ce099bcd668ccf43"
+      "sha256": "96c8733253ff26607dd570bb0f810f371740f7c8db505a01e537977f2fe9f1ad"
     },
     {
       "id": "world-countries",
@@ -67,9 +67,9 @@
       "category": "World",
       "version": "1.0.0",
       "url": "packs/world-countries.json",
-      "sizeBytes": 291694,
+      "sizeBytes": 298211,
       "subdivisionCount": 197,
-      "sha256": "72202e205936772c6f47e377e1215075148f134e1a489abfd6a4d5bd867f1eff"
+      "sha256": "24608f7165fa96142780f55d9e1e61743a0de16d400cdd118ebdc922b36e1829"
     }
   ]
 }
