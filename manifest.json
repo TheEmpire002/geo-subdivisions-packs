@@ -70,6 +70,26 @@
       "sizeBytes": 298211,
       "subdivisionCount": 197,
       "sha256": "24608f7165fa96142780f55d9e1e61743a0de16d400cdd118ebdc922b36e1829"
+    },
+    {
+      "id": "world-rivers",
+      "title": "World (37 Major Rivers)",
+      "category": "World",
+      "version": "1.0.0",
+      "url": "packs/world-rivers.json",
+      "sizeBytes": 139683,
+      "subdivisionCount": 37,
+      "sha256": "532d8a57f8a340995abfc3bea064d0030cb0ca216ee43b4bc1b7a0a6ddb6699a"
+    },
+    {
+      "id": "world-vegetation",
+      "title": "World (14 Vegetation Biomes)",
+      "category": "World",
+      "version": "1.0.0",
+      "url": "packs/world-vegetation.json",
+      "sizeBytes": 384358,
+      "subdivisionCount": 14,
+      "sha256": "9e0ffde683035909af3814e1ed8672b7ac81da932a519bc2ff69c6c4344ef6f1"
     }
   ]
 }
