@@ -22,6 +22,36 @@
       "sha256": "ef6fd8db3abf194556e44e371179986b707e3202800984e78bcdd507c1437e73"
     },
     {
+      "id": "es-communities-19",
+      "title": "Spain (17 Communities + 2 Cities)",
+      "category": "Europe",
+      "version": "1.0.0",
+      "url": "packs/es-communities-19.json",
+      "sizeBytes": 42327,
+      "subdivisionCount": 19,
+      "sha256": "91db8f2891cdaff221b367a6061d73e24bc262632c1c7806869c97996f490f60"
+    },
+    {
+      "id": "id-provinces-34",
+      "title": "Indonesia (34 Provinces)",
+      "category": "Asia",
+      "version": "1.0.0",
+      "url": "packs/id-provinces-34.json",
+      "sizeBytes": 93947,
+      "subdivisionCount": 34,
+      "sha256": "581c08843d1d241b374733ff33f354349d950da7c7ef51a7fd511db89470af86"
+    },
+    {
+      "id": "in-states-36",
+      "title": "India (28 States + 8 Union Territories)",
+      "category": "Asia",
+      "version": "1.0.0",
+      "url": "packs/in-states-36.json",
+      "sizeBytes": 84236,
+      "subdivisionCount": 36,
+      "sha256": "7ed275e3709ad4ed7c8c0d05659b4df73ac8ca92d155b5a6b0f63170ef1f6b8a"
+    },
+    {
       "id": "jp-prefectures-47",
       "title": "Japan (47 Prefectures)",
       "category": "Asia",
@@ -30,6 +60,46 @@
       "sizeBytes": 98211,
       "subdivisionCount": 47,
       "sha256": "c05584768d6fb257f8524cb915e1a9d9cbd155799ac532aee27fe10d92c11d88"
+    },
+    {
+      "id": "mx-states-32",
+      "title": "Mexico (31 States + CDMX)",
+      "category": "North America",
+      "version": "1.0.0",
+      "url": "packs/mx-states-32.json",
+      "sizeBytes": 59136,
+      "subdivisionCount": 32,
+      "sha256": "7e922de4c0d60b3984706d509538207b18982f766132645c6b72b1a43b649abc"
+    },
+    {
+      "id": "my-states-16",
+      "title": "Malaysia (13 States + 3 Federal Territories)",
+      "category": "Asia",
+      "version": "1.0.0",
+      "url": "packs/my-states-16.json",
+      "sizeBytes": 59020,
+      "subdivisionCount": 16,
+      "sha256": "b60967bca30bc0fab0b2017df88a0cdd3c3b3386839bb105395f576b3b3d6cf8"
+    },
+    {
+      "id": "ru-subjects-83",
+      "title": "Russia (83 Federal Subjects)",
+      "category": "Europe & Asia",
+      "version": "1.0.0",
+      "url": "packs/ru-subjects-83.json",
+      "sizeBytes": 184113,
+      "subdivisionCount": 83,
+      "sha256": "6b1241e8259eeb7565b6f25aa1f51e9371245d3a8000f014a2c58cc1f18e9707"
+    },
+    {
+      "id": "tr-provinces-81",
+      "title": "Türkiye (81 Provinces)",
+      "category": "Asia",
+      "version": "1.0.0",
+      "url": "packs/tr-provinces-81.json",
+      "sizeBytes": 91812,
+      "subdivisionCount": 81,
+      "sha256": "123909ec385dc51c163545ae075313bb24f101b7b76f3f344cfa51e27ae4fb0f"
     },
     {
       "id": "us-states-51",
