@@ -135,11 +135,11 @@
       "id": "world-countries",
       "title": "World (197 Countries)",
       "category": "World",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "packs/world-countries.json",
-      "sizeBytes": 298211,
+      "sizeBytes": 299187,
       "subdivisionCount": 197,
-      "sha256": "24608f7165fa96142780f55d9e1e61743a0de16d400cdd118ebdc922b36e1829"
+      "sha256": "ed62eb4262eb89922156174161bb4a2f09274896ecc4e2ab026f44e1304624a3"
     },
     {
       "id": "world-rivers",
