@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "clues": [
+    {
+      "kind": "bollards",
+      "title": "Bollards",
+      "version": "1.0.0",
+      "url": "bollards@1.0.0.json",
+      "sizeBytes": 936104,
+      "count": 91,
+      "sha256": "7f0a79e94fab3c7495c047f0511e6443ceac8ed646035cf72a16bd91f0408a6c"
+    }
+  ]
+}
